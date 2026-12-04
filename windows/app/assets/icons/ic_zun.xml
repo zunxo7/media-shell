@@ -1,0 +1,4 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+  <!-- Zun: the z of the zunflix wordmark (Geist 600), centred, drawn dark on the white disc of his bubble and picture (the "AI" tag says what he is) -->
+  <path android:pathData="M6.75 18.00 L6.75 15.61 L13.69 8.23 L7.01 8.23 L7.01 6.00 L17.08 6.00 L17.08 8.39 L10.07 15.77 L17.25 15.77 L17.25 18.00 Z" android:fillColor="#FFFFFF"/>
+</vector>
